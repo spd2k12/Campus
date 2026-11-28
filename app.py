@@ -3,7 +3,6 @@ import sqlite3, os
 from pathlib import Path
 from functools import wraps
 from datetime import datetime
-
 BASE = Path(__file__).resolve().parent
 DB_PATH = "/tmp/campuscare.db"
 DB_PATH.parent.mkdir(parents=True, exist_ok=True)
