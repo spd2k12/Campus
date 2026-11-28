@@ -5,7 +5,7 @@ from functools import wraps
 from datetime import datetime
 
 BASE = Path(__file__).resolve().parent
-DB_PATH = BASE / "instance" / "campuscare.db"
+DB_PATH = "/tmp/campuscare.db"
 DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 app = Flask(__name__)
 app.secret_key = os.environ.get(
@@ -15,7 +15,7 @@ app.secret_key = os.environ.get(
 
 def db():
     if "db" not in g:
-        g.db = sqlite3.connect(str(DB_PATH))
+        g.db = sqlite3.connect(DB_PATH)
         g.db.row_factory = sqlite3.Row
         g.db.execute("PRAGMA foreign_keys = ON")
     return g.db
