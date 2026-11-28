@@ -1,0 +1,14 @@
+Test ID,Test Scenario,Steps,Expected Result,Actual Result
+TC01,Launch app,Run python app.py,Home page loads,To be tested
+TC02,Student registration,Register a new email,Account is created,To be tested
+TC03,Duplicate registration,Register same email twice,Duplicate email warning,To be tested
+TC04,Valid student login,Use demo student credentials,Student dashboard loads,To be tested
+TC05,Invalid login,Enter wrong password,Error message appears,To be tested
+TC06,Create complaint,Submit all required fields,Complaint ID generated,To be tested
+TC07,Required validation,Submit empty complaint form,Validation prevents submission,To be tested
+TC08,Admin assignment,Assign complaint to staff,Status becomes Assigned,To be tested
+TC09,Staff progress update,Set status In Progress,Status is updated,To be tested
+TC10,Resolve complaint,Set status Resolved and note,Resolution appears in details,To be tested
+TC11,Student feedback,Rate own resolved complaint,Feedback saved,To be tested
+TC12,Access restriction,Student opens another student's complaint,Access is denied,To be tested
+TC13,Admin report,Open Reports,Complaint register appears,To be tested

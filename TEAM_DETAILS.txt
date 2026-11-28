@@ -1,0 +1,11 @@
+Barapada School of Engineering and Technology
+Barapada, Bhadrak
+Department of Computer Science and Engineering & Information Technology
+Project: CampusCare – Smart Campus Complaint & Maintenance Management System
+Guide and HOD: Prof. SATYAPADA DAS
+Academic Session: 2026-2027
+
+1. Mrutyunjay Dey — F24002004011
+2. Suman Sourav Swain — F24002007047
+3. Sriman Swadhin Mahunta — F24002007041
+4. Rajesh Bharati — F24002007030
